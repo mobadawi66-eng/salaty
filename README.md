@@ -8,11 +8,13 @@
 
 ## 📥 تحميل التطبيق
 
-### [⬇️ حمّل صلاتي الآن (Android)](https://github.com/mobadawi66-eng/salaty/releases/download/v2.1.1/salaty.apk)
+### [⬇️ حمّل صلاتي الآن (Android)](https://github.com/mobadawi66-eng/salaty/releases/latest/download/salaty.apk)
 
 مجانًا وبدون إعلانات — وبيشتغل بدون إنترنت
 
 > بعد التحميل ثبّت الملف، ولو ظهر تحذير «تثبيت من مصادر غير معروفة» اسمح بالتثبيت من المتصفح مرة واحدة وكمل.
+
+<img src="images/install.png" width="620" alt="طريقة التثبيت وتخطي تحذير جوجل">
 
 </div>
 
@@ -64,7 +66,7 @@
 
 <img src="images/occasions.png" width="240" alt="المناسبات">
 
-### [⬇️ حمّل صلاتي الآن](https://github.com/mobadawi66-eng/salaty/releases/download/v2.1.1/salaty.apk)
+### [⬇️ حمّل صلاتي الآن](https://github.com/mobadawi66-eng/salaty/releases/latest/download/salaty.apk)
 
 **تطوير: محمد بدوي** 🤲
 
